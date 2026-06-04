@@ -1,0 +1,11 @@
+# Fichiers techniques de Python (inutiles sur GitHub)
+__pycache__/
+*.pyc
+
+# Dossiers d'environnement et d'éditeur
+.venv/
+venv/
+.vscode/
+
+# Mémoires locales du pacte, si un jour il en écrit (elles restent chez toi)
+*_memory.json
